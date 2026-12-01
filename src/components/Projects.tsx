@@ -68,15 +68,14 @@ const PROJECTS: Project[] = [
     liveLabel: 'Live Demo',
   },
   {
-    title: 'CORE9',
-    subtitle: 'Autonomous Crisis Operating System',
+    title: 'Asterline Labs',
+    subtitle: 'Multi-Agent AI Research & Memory Engine',
     description:
-      'Built an AI-powered crisis management platform to monitor incidents, coordinate emergency response tasks, and manage emergency contacts.Integrated Google Gemini AI, real-time incident updates, automated crisis monitoring, and report generation to support faster, data-driven response decisions.',
-    tech: ['React', 'Vite', 'Tailwind', 'Node.js', 'Express', 'MongoDB', 'Supabase', 'Gemini AI'],
+      'Built a stateful multi-agent research assistant using LangGraph to orchestrate triage, research, and synthesis workflows powered by Gemini 1.5 Flash. Integrated ChromaDB semantic retrieval, user-isolated SQLite persistent memory with temporal conflict resolution, and end-to-end observability via LangSmith tracing.',
+    tech: ['Python', 'LangGraph', 'Gemini 1.5 Flash', 'ChromaDB', 'SQLite', 'LangSmith', 'Streamlit'],
     accentColor: '#C7F9E8',
-    github: 'https://github.com/NagaTejaSriCore/Core9.git',
-    live: 'https://core9-frontend.vercel.app/',
-    liveLabel: 'Live Demo',
+    github: 'https://github.com/psnaasritha0508/asterline-labs',
+    live: 'https://asterline-labs.streamlit.app/',
   },
   {
     title: 'Krishna Fancies',
